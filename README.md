@@ -1,6 +1,6 @@
 # WANDER — Travel & Adventure Guide
 
-A premium travel & adventure guide website built for the Entelligo Frontend Developer Internship assignment.
+A premium travel & adventure guide website built for Entelligo Frontend Developer Internship assignment.
 
 ## Tech Stack
 
